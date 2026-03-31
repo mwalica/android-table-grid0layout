@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:columnCount="3"
+    android:useDefaultMargins="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_columnWeight="1"
+        android:background="#FFAAD3"
+        android:text="Text 1" />
+    <TextView
+        android:layout_columnWeight="2"
+        android:background="#C2DFFF"
+        android:text="Text 2" />
+    <TextView
+        android:background="#DBFFBD"
+        android:text="Text 3" />
+    <TextView
+        android:layout_columnWeight="1"
+        android:background="#A5D1FF"
+        android:text="Text 4" />
+    <TextView
+        android:layout_columnWeight="2"
+        android:background="#FFE4A3"
+        android:text="Text 5" />
+    <TextView
+        android:background="#B9FFBA"
+        android:text="Text 6" />
+</GridLayout>

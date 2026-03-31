@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:stretchColumns="0,1,2,3"
+    tools:context=".MainActivity">
+
+    <TableRow>
+
+        <TextView
+            android:padding="6dp"
+            android:text="Text 1"
+            android:background="#FFC5CC"
+            />
+        <TextView
+            android:padding="6dp"
+            android:text="Text 2"
+            android:background="#FFB2FF"
+            />
+        <TextView
+            android:padding="6dp"
+            android:layout_span="2"
+            android:text="Text 3"
+            android:background="#CBFFD6"
+            />
+    </TableRow>
+    <TableRow>
+
+        <TextView
+            android:padding="6dp"
+            android:text="Text 4"
+            android:background="#93C7FF"
+            />
+        <TextView
+            android:padding="6dp"
+            android:text="Text 5"
+            android:background="#FFB4D3"
+            />
+        <TextView
+            android:padding="6dp"
+            android:text="Text 6"
+            android:background="#B3BEFF"
+            />
+        <TextView
+            android:padding="6dp"
+            android:text="Text 7"
+            android:background="#FFD7B2"
+            />
+    </TableRow>
+
+</TableLayout>
